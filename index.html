@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#244b36">
+  <meta name="description" content="Vantala Master – traditional Godavari sweets, savouries, festival sare and wedding sare orders in Unagatala, Chagallu Mandal, Andhra Pradesh.">
+  <meta property="og:title" content="Vantala Master | Godavari Traditional Taste">
+  <meta property="og:description" content="Homemade traditional sweets, hot items and special festival & wedding orders.">
+  <title>Vantala Master | Godavari Traditional Taste</title>
+  <style>
+    :root{--green:#244b36;--green2:#376447;--cream:#fffaf0;--paper:#fffdf8;--gold:#c88a2b;--ink:#26352b;--muted:#667267;--line:#eadfca}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65}
+    a{color:inherit} .topbar{background:var(--green);color:#fff;text-align:center;padding:8px 16px;font-size:.88rem;letter-spacing:.04em}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,253,248,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .nav{max-width:1160px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brandmark{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#f5e7c9;font-size:25px}
+    .brand strong{display:block;color:var(--green);font-size:1.05rem;line-height:1.25}.brand small{color:var(--muted);font-size:.78rem}
+    nav{display:flex;align-items:center;gap:22px}nav a{text-decoration:none;font-size:.9rem;font-weight:650;color:#405247}nav a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 20px;text-decoration:none;font-weight:750;border:1px solid transparent;transition:.2s}
+    .btn-primary{background:var(--green);color:#fff}.btn-primary:hover{background:var(--green2);transform:translateY(-1px)}
+    .btn-outline{border-color:var(--green);color:var(--green);background:transparent}.btn-outline:hover{background:#edf2eb}
+    .hero{background:radial-gradient(ellipse at 80% 15%,#f4dfb6 0,transparent 38%),linear-gradient(135deg,#fffaf0,#f6f0df);border-bottom:1px solid var(--line)}
+    .hero-inner{max-width:1160px;margin:auto;padding:76px 22px 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
+    .eyebrow{color:var(--gold);font-weight:800;letter-spacing:.15em;text-transform:uppercase;font-size:.76rem}
+    h1{font-family:Georgia,serif;color:var(--green);font-size:clamp(2.7rem,6vw,5rem);line-height:1.03;margin:12px 0}
+    .telugu-name{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:750;color:#8b5a20;margin:0 0 14px}
+    .hero p{font-size:1.08rem;color:#536257;max-width:650px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .hero-art{min-height:300px;border:1px solid #e8d7b6;border-radius:28px;background:linear-gradient(145deg,#f4e4c4,#fff8e9);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 18px 50px #4a3b1712}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #d5b77c;border-radius:50%;width:245px;height:245px}
+    .hero-art:after{width:190px;height:190px}
+    .food-icons{position:relative;z-index:1;font-size:4.4rem;letter-spacing:.12em;text-align:center;line-height:1.7}
+    .food-icons span{display:block;font-family:Georgia,serif;font-size:1rem;letter-spacing:.16em;color:var(--green);font-weight:800}
+    .quickfacts{max-width:1160px;margin:-24px auto 0;padding:0 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;position:relative}
+    .fact{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 8px 24px #47351a0b}
+    .fact b{display:block;color:var(--green);font-size:1.08rem}.fact span{font-size:.88rem;color:var(--muted)}
+    section{max-width:1160px;margin:auto;padding:76px 22px}
+    .section-head{text-align:center;margin:0 auto 34px;max-width:720px}.section-head .eyebrow{margin-bottom:6px}
+    h2{font-family:Georgia,serif;color:var(--green);font-size:clamp(2rem,4vw,3rem);line-height:1.15;margin:4px 0 10px}
+    .section-head p{color:var(--muted);margin:0}
+    .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .menu-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}
+    .menu-card h3{color:var(--green);font-size:1.35rem;margin:0 0 6px}.menu-card .sub{color:var(--muted);font-size:.9rem;margin:0 0 18px}
+    .items{display:grid;grid-template-columns:1fr 1fr;gap:9px 18px;padding:0;margin:0;list-style:none}
+    .items li{padding:8px 0;border-bottom:1px dashed #e9dfcf;font-size:.94rem}
+    .items .te{display:block;color:#6b776c;font-size:.83rem}
+    .special{background:#f3ecdc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .special-inner{max-width:1160px;margin:auto;padding:70px 22px}
+    .special-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+    .special-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px}
+    .special-card .emoji{font-size:2rem}.special-card h3{color:var(--green);margin:8px 0 3px}.special-card p{margin:0;color:var(--muted);font-size:.94rem}
+    .price-panel{max-width:860px;margin:0 auto;background:var(--green);color:#fff;border-radius:22px;padding:30px;text-align:center}
+    .price{font-family:Georgia,serif;font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;color:#ffe2a8;line-height:1.2}
+    .price-panel p{margin:8px 0 0;color:#e5eee6}.note{font-size:.88rem!important;opacity:.88}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:22px;background:var(--paper);border:1px solid var(--line);border-radius:18px}.step b{display:block;color:var(--green);font-size:1.08rem}.step span{font-size:2rem}
+    .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}.contact-card h3{color:var(--green);margin-top:0}
+    .contact-line{padding:12px 0;border-bottom:1px solid var(--line)}.contact-line:last-child{border:0}
+    .contact-line small{display:block;color:var(--muted)}.contact-line a{font-weight:750;color:var(--green);text-decoration:none}
+    .contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    footer{background:#1e3e2d;color:#e8efe8;text-align:center;padding:28px 20px;font-size:.9rem}footer strong{color:#ffe0a2}
+    .floating{position:fixed;right:18px;bottom:18px;z-index:20;box-shadow:0 8px 24px #0002}
+    @media(max-width:800px){nav{display:none}.hero-inner{grid-template-columns:1fr;padding-top:55px}.hero-art{min-height:220px}.quickfacts{grid-template-columns:1fr;margin-top:14px}.menu-grid,.contact-wrap{grid-template-columns:1fr}.special-cards,.steps{grid-template-columns:1fr}}
+    @media(max-width:460px){.items{grid-template-columns:1fr}.hero-actions .btn{width:100%}section{padding:58px 18px}.special-inner{padding:58px 18px}.nav{padding:10px 16px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">🌿 GODAVARI TRADITIONAL TASTE · గోదావరి సంప్రదాయ రుచులు</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="Vantala Master home"><span class="brandmark">🥘</span><span><strong>VANTALA MASTER</strong><small>గుడపాటి ప్రకాష్ రావు</small></span></a>
+      <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#special-orders">Special Orders</a><a href="#contact">Contact</a></nav>
+      <a class="btn btn-primary" href="https://wa.me/918309129294?text=Namaste%20Vantala%20Master%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">|| శుభం భవతు || · HOMEMADE WITH TRADITION</div>
+          <h1>Vantala Master</h1>
+          <div class="telugu-name">గుడపాటి ప్రకాష్ రావు</div>
+          <p>మన గోదావరి సంప్రదాయ రుచులు… మీ ఇంటి వేడుకలకు ప్రత్యేక వంటకాలు! Traditional sweets, savoury snacks and made-to-order festive favourites.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#special-orders">Festival &amp; Wedding Orders</a>
+            <a class="btn btn-outline" href="#menu">Explore Menu</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Traditional food decoration">
+          <div class="food-icons">🍘 🪔 🍬<span>రుచిలో సంప్రదాయం</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="quickfacts">
+      <div class="fact"><b>🌿 Authentic Godavari Taste</b><span>Traditional sweets &amp; hot items</span></div>
+      <div class="fact"><b>🎁 Order &amp; Packing Available</b><span>Freshly prepared for your occasions</span></div>
+      <div class="fact"><b>📅 Book 2 Days Ahead</b><span>ఆర్డర్ కోసం కనీసం 2 రోజుల ముందుగా సంప్రదించండి.</span></div>
+    </div>
+
+    <section id="menu">
+      <div class="section-head"><div class="eyebrow">OUR TRADITIONAL MENU</div><h2>స్వీట్స్ &amp; హాట్ ఐటమ్స్</h2><p>Freshly prepared traditional favourites. Prices and quantities can be confirmed when you place your order.</p></div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>🍬 తీపి పదార్థాలు | Sweets</h3><p class="sub">Traditional homemade sweets</p>
+          <ul class="items">
+            <li>అరిసెలు <span class="te">Ariselu</span></li>
+            <li>నువ్వుల అరిసెలు <span class="te">Nuvvula Ariselu</span></li>
+            <li>సున్నుండలు <span class="te">Sunnundalu</span></li>
+            <li>కజ్జికాయలు <span class="te">Kajjikayalu</span></li>
+            <li>రవ్వ లడ్డు <span class="te">Rava Laddu</span></li>
+            <li>బూందీ లడ్డు <span class="te">Boondi Laddu</span></li>
+            <li>బందరు లడ్డు <span class="te">Bandar Laddu</span></li>
+            <li>తీపి గవ్వలు <span class="te">Teepi Gavvalu</span></li>
+            <li>పాకుండలు <span class="te">Paakundalu</span></li>
+            <li>నువ్వుల ఉండలు <span class="te">Nuvvula Undalu</span></li>
+            <li>కొబ్బరి ఉండలు <span class="te">Kobbari Undalu</span></li>
+            <li>గోరుమిటీలు <span class="te">Gorumeetilu</span></li>
+            <li>గులాబీ పువ్వులు <span class="te">Gulabi Puvvulu</span></li>
+            <li>కోవా కజ్జికాయలు <span class="te">Kova Kajjikayalu</span></li>
+            <li>పనస తొనలు <span class="te">Panasa Thonalu</span></li>
+            <li>చలిమిడి <span class="te">Chalimidi</span></li>
+            <li>పూర్ణం బూరెలు <span class="te">Poornam Boorelu</span></li>
+            <li>పరమాన్నం / బెల్లం పరమాన్నం <span class="te">Paramannam / Bellam Paramannam</span></li>
+            <li>చక్కెర పొంగలి <span class="te">Chakkera Pongali</span></li>
+          </ul>
+        </article>
+        <article class="menu-card">
+          <h3>🌶️ కారం / హాట్ ఐటమ్స్ | Savouries</h3><p class="sub">Crispy savoury snacks and favourites</p>
+          <ul class="items">
+            <li>పప్పు చెక్కలు <span class="te">Pappu Chekkalu</span></li>
+            <li>జంతికలు <span class="te">Jantikalu</span></li>
+            <li>చక్రాలు <span class="te">Chakralu</span></li>
+            <li>చేగోడీలు <span class="te">Chegodilu</span></li>
+            <li>కారప్పూస <span class="te">Karappusa</span></li>
+            <li>బూందీ మిక్చర్ <span class="te">Boondi Mixture</span></li>
+            <li>కారం గవ్వలు <span class="te">Kaaram Gavvalu</span></li>
+            <li>కారం కొమ్ములు <span class="te">Kaaram Kommulu</span></li>
+            <li>మినప గారెలు <span class="te">Minapa Garelu</span></li>
+            <li>అరటికాయ బజ్జీ <span class="te">Aratikaya Bajji</span></li>
+            <li>మిరపకాయ బజ్జీ <span class="te">Mirapakaya Bajji</span></li>
+            <li>రిబ్బన్ పకోడీ <span class="te">Ribbon Pakodi</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="special" id="special-orders">
+      <div class="special-inner">
+        <div class="section-head"><div class="eyebrow">MADE FOR YOUR CELEBRATIONS</div><h2>పండుగ సారె &amp; పెళ్లి సారె</h2><p>Special preparation for family celebrations, auspicious occasions and festive gatherings.</p></div>
+        <div class="special-cards">
+          <article class="special-card"><div class="emoji">🪔</div><h3>పండుగ సారె</h3><b>Festival Sare Orders</b><p>పండుగలు, పూజలు మరియు సంప్రదాయ వేడుకల కోసం ప్రత్యేకంగా తయారు చేయబడును.</p></article>
+          <article class="special-card"><div class="emoji">💍</div><h3>పెళ్లి సారె</h3><b>Wedding Sare Orders</b><p>పెళ్లిళ్లు, నిశ్చితార్థాలు మరియు శుభకార్యాల కోసం ఆర్డర్లు స్వీకరించబడును.</p></article>
+          <article class="special-card"><div class="emoji">🎊</div><h3>పండుగలు &amp; శుభకార్యాలు</h3><b>Festivals &amp; Auspicious Events</b><p>Festival functions, poojas, housewarmings, birthdays, engagements and family celebrations.</p></article>
+        </div>
+      </div>
+    </div>
+
+    <section id="price">
+      <div class="price-panel">
+        <div class="eyebrow" style="color:#ffe0a2">ధర | PRICE</div>
+        <div class="price">₹250–₹260 <span style="font-size:1.1rem">/ kg</span></div>
+        <p>ప్యాకింగ్ ఖర్చుతో సహా | Packing included</p>
+        <p class="note">Final rate may be confirmed based on the selected item and order quantity.</p>
+      </div>
+    </section>
+
+    <section id="how-to-order">
+      <div class="section-head"><div class="eyebrow">HOW TO ORDER</div><h2>ఆర్డర్ చేసే విధానం</h2><p>Simple ordering for your home, festival or wedding function.</p></div>
+      <div class="steps">
+        <div class="step"><span>📋</span><b>1. Select your items</b>మీకు కావలసిన వంటకాలు ఎంచుకోండి.</div>
+        <div class="step"><span>📲</span><b>2. Contact us</b>WhatsApp లేదా ఫోన్ ద్వారా వివరాలు చెప్పండి.</div>
+        <div class="step"><span>🎁</span><b>3. Confirm your order</b>కనీసం 2 రోజుల ముందుగా ఆర్డర్ ఖరారు చేయండి.</div>
+      </div>
+      <p style="text-align:center;color:#8a5b20;font-weight:750;margin-top:22px">⏰ తయారీ కోసం కనీసం 2 రోజుల ముందుగా ఆర్డర్ ఇవ్వండి | Please order at least 2 days in advance.</p>
+    </section>
+
+    <section id="contact">
+      <div class="section-head"><div class="eyebrow">GET IN TOUCH</div><h2>ఆర్డర్ల కోసం సంప్రదించండి</h2><p>We welcome festival, wedding, family-function and regular orders.</p></div>
+      <div class="contact-wrap">
+        <div class="contact-card">
+          <h3>📍 మా చిరునామా | Our Address</h3>
+          <div class="contact-line">Unagatala, Near Small Hanuman Temple, School Backside House, Main Road, Chagallu Mandal, East Godavari District – 534342, Andhra Pradesh.<small>ఉనగట్ల, చిన్న హనుమాన్ టెంపుల్ దగ్గర, స్కూల్ వెనుక ఇల్లు, మెయిన్ రోడ్, చాగల్లు మండలం.</small></div>
+          <div class="contact-actions"><a class="btn btn-outline" href="https://maps.app.goo.gl/YeeFaikzD91TCJvg9?g_st=acadd" target="_blank" rel="noopener">📍 Open Google Maps</a></div>
+        </div>
+        <div class="contact-card">
+          <h3>📞 Contact &amp; WhatsApp</h3>
+          <div class="contact-line"><small>WhatsApp Orders</small><a href="https://wa.me/918309129294" target="_blank" rel="noopener">8309129294</a></div>
+          <div class="contact-line"><small>Phone Contact</small><a href="tel:+919948994913">9948994913</a></div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/918309129294?text=Namaste%20Vantala%20Master%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">💬 WhatsApp to Order</a>
+            <a class="btn btn-outline" href="tel:+919948994913">☎ Call Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><strong>Vantala Master – Gudapati Prakash Rao</strong><br>గోదావరి రుచులు… తరతరాల సంప్రదాయాలు…<br>© 2026 Vantala Master. All rights reserved.</footer>
+  <a class="btn btn-primary floating" href="https://wa.me/918309129294?text=Namaste%20Vantala%20Master%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Order on WhatsApp">WhatsApp Order</a>
+</body>
+</html>
